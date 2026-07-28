@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- meta discription -->
+    <meta name="description"
+        content="Play a modern Snake game built with JavaScript. Smooth controls, adjustable speed, real-time scoring, and a clean responsive design for an enjoyable gaming experience.">
+    <!-- google search console verification code -->
+    <meta name="google-site-verification" content="yhzXr693LxYdyKQptKva_NC1hPz6833hVUQLX2V3o1s" />
+    <!-- favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.webp">
+    <title>Hafiz Abdullah Anwar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+</head>
+
+<body>
+    <main>
+        <section>
+            <div class="info">
+                <div class="high-score">
+                    <span>High Score : <span> 0</span></span>
+                    <button class="high-score-reset">Reset</button>
+                </div>
+                <div class="score">
+                    <span>Score : <span> 0</span></span>
+                </div>
+                <div class="time">
+                    <span><span> 0</span></span>
+                </div>
+                <div class="speed-setter">
+                    <label for="speed-setter-range">Game Speed :</label>
+                    <input type="range" value="3" min="0" max="9" step="1" name="speed-setter" id="speed-setter-range">
+                    <div class="speed-setter-display">3</div>
+                </div>
+            </div>
+            <div class="board">
+            </div>
+            <modal class="start-modal">
+                <button class="start">Start Game</button>
+                <div class="your-score"></div>
+                <button class="feedback start">feedback</button>
+            </modal>
+        </section>
+    </main>
+    <script defer type="module" src="script.js"></script>
+    <script defer type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <!-- <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script> -->
+</body>
+
+</html>
